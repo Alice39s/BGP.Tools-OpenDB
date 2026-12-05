@@ -1,0 +1,15 @@
+{
+  "timestamp": 1796508719,
+  "version": "1.0",
+  "stats": {
+    "generated_at": "2026-12-05T22:12:11.375Z"
+  },
+  "hash_list": {
+    "index-meta.json": "9523a0e72f2d60dc161be9d5138d3d2afc0d01435f4c86722d2aefb73705174e",
+    "table-original.jsonl": "05faf61f71caad0e8640c86a4327c286a0454415af67dabce69efa2cf300abfc",
+    "ipv4.jsonl": "8e17ab8f751138bdbd528620dcc5a7d573bda821ddfe562caeebca42add8e20a",
+    "ipv6.jsonl": "f226477af64ac5596a08631a1896ac01510eb434a7a7aeb9a1d0caa8ae2e7150",
+    "table-original.jsonl.gz": "4968ba4d494d318a4b10f002d2c2f4b22f2777c08bae0f87d0bf87b9022d399a",
+    "table.mmdb": "71e8b1e23747fa6a20923277ca33d3d2bd011234f30fda64c2ff9346db5fdd94"
+  }
+}

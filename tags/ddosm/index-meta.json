@@ -1,0 +1,14 @@
+{
+  "timestamp": 1796432645,
+  "version": "1.0",
+  "tag_name": "ddosm",
+  "tag_count": 78,
+  "actual_entries": 78,
+  "stats": {
+    "generated_at": "2026-12-05T01:04:05.731Z"
+  },
+  "hash_list": {
+    "index-meta.json": "84b45742997aae6b0625151927ef0a5c541d22ce9fbc69560580b8515ea7961e",
+    "tags-ddosm.csv": "523ed9f666490ba098dd7e70acd87867ca97bcab96364075bc10a597ab06d48f"
+  }
+}

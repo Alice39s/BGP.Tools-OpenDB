@@ -1,0 +1,14 @@
+{
+  "timestamp": 1796432645,
+  "version": "1.0",
+  "tag_name": "anycast",
+  "tag_count": 977,
+  "actual_entries": 977,
+  "stats": {
+    "generated_at": "2026-12-05T01:04:05.749Z"
+  },
+  "hash_list": {
+    "index-meta.json": "3df423c95e6f7ec7424e33ac7e7d40e7ac631aa9468c476a5585157cd4cd71a2",
+    "tags-anycast.csv": "069aab0f7498b1ac31e30639dff9a6707379850372c74f2b6e4087c88b2119ff"
+  }
+}

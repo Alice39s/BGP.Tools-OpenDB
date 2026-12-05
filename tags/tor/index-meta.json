@@ -1,0 +1,14 @@
+{
+  "timestamp": 1796432645,
+  "version": "1.0",
+  "tag_name": "tor",
+  "tag_count": 988,
+  "actual_entries": 988,
+  "stats": {
+    "generated_at": "2026-12-05T01:04:05.695Z"
+  },
+  "hash_list": {
+    "index-meta.json": "2dbea7a84587b2342fad6baaf7f66d59b49ebe57bd17ce17708b855393eed38f",
+    "tags-tor.csv": "59666e2d19445e96bedf01e3005cff80fd7e03caf8072bd6399009a9a9a75208"
+  }
+}
