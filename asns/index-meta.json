@@ -1,0 +1,12 @@
+{
+  "timestamp": 1797037754,
+  "version": "1.0",
+  "stats": {
+    "generated_at": "2026-12-12T01:09:14.864Z"
+  },
+  "hash_list": {
+    "index-meta.json": "fa27762679a3c054ad7ae0c23abd6a35607debcc11eb760d73b61e3ea0021ec9",
+    "asns.csv": "db565acd51bc380dd2084481e40db0310c084ea8b49899b4205f1f50fa695ac3",
+    "asns.csv.gz": "539388c1dbe2ed28f6148f1b05986009bf267218c803acf8b9207ea94285f431"
+  }
+}
