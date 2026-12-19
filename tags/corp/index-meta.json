@@ -1,0 +1,14 @@
+{
+  "timestamp": 1797642231,
+  "version": "1.0",
+  "tag_name": "corp",
+  "tag_count": 598,
+  "actual_entries": 598,
+  "stats": {
+    "generated_at": "2026-12-19T01:03:51.081Z"
+  },
+  "hash_list": {
+    "index-meta.json": "f97657bd3904a50f4ab9af5c5fe66837e60cd8fe3d7bca2d1c33c89ca2d18744",
+    "tags-corp.csv": "b389bb32be7e852d59920417464b85b6bd7ae94d590456ae67de67375f949256"
+  }
+}

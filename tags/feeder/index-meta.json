@@ -1,0 +1,14 @@
+{
+  "timestamp": 1797642231,
+  "version": "1.0",
+  "tag_name": "feeder",
+  "tag_count": 0,
+  "actual_entries": 80,
+  "stats": {
+    "generated_at": "2026-12-19T01:03:51.078Z"
+  },
+  "hash_list": {
+    "index-meta.json": "b4830dbc410adc318648722084a075042e01c4ff110eb8dd9b682edb56cee1c0",
+    "tags-feeder.csv": "02956d1a3b95bf232a74f096de995de69584ca7fdb43b1791dd26c2aaea8f9e3"
+  }
+}

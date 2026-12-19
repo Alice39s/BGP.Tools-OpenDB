@@ -1,0 +1,14 @@
+{
+  "timestamp": 1797642231,
+  "version": "1.0",
+  "tag_name": "mobile",
+  "tag_count": 390,
+  "actual_entries": 390,
+  "stats": {
+    "generated_at": "2026-12-19T01:03:51.071Z"
+  },
+  "hash_list": {
+    "index-meta.json": "1480106549923b90e3476967630af4b217269495197d082a3c2e45bae852025e",
+    "tags-mobile.csv": "33e5cc6ed39294c53ad2f42efa3185756b47855538670c295c3bb439980577e4"
+  }
+}

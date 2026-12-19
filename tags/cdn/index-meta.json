@@ -1,0 +1,14 @@
+{
+  "timestamp": 1797642231,
+  "version": "1.0",
+  "tag_name": "cdn",
+  "tag_count": 111,
+  "actual_entries": 111,
+  "stats": {
+    "generated_at": "2026-12-19T01:03:51.030Z"
+  },
+  "hash_list": {
+    "index-meta.json": "5c300dc18e0981b028a44d2e038a6277e37d91368ae88da4c446b70c3c587bd1",
+    "tags-cdn.csv": "c91b51145741fc3fc1bd1df5cd9a2954031bbcd989523d16fe64cddca06e59f1"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "timestamp": 1797642231,
+  "version": "1.0",
+  "tag_name": "jv6",
+  "tag_count": 7875,
+  "actual_entries": 7797,
+  "stats": {
+    "generated_at": "2026-12-19T01:03:51.062Z"
+  },
+  "hash_list": {
+    "index-meta.json": "cf19cb8c446fd6098ea12a7303762b7347e6553cc5014c0fd9868544f660816b",
+    "tags-jv6.csv": "24158556a219279c0d4b8773e0316fceb8d439ea238b1093c47bf6d68ab80a11"
+  }
+}

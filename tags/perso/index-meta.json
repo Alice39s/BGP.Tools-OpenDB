@@ -1,0 +1,14 @@
+{
+  "timestamp": 1797642231,
+  "version": "1.0",
+  "tag_name": "perso",
+  "tag_count": 1625,
+  "actual_entries": 1625,
+  "stats": {
+    "generated_at": "2026-12-19T01:03:51.021Z"
+  },
+  "hash_list": {
+    "index-meta.json": "e4419fad0af7a240bea202ff7c07911c38546892ed1bccd28e6b6b8a66da3737",
+    "tags-perso.csv": "5886c2e5569a1af10d7c5e2ffd13d9b0178c9cf9285eb3592705ba8846d46c89"
+  }
+}
