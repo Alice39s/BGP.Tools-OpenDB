@@ -1,0 +1,14 @@
+{
+  "timestamp": 1798247067,
+  "version": "1.0",
+  "tag_name": "event",
+  "tag_count": 24,
+  "actual_entries": 24,
+  "stats": {
+    "generated_at": "2026-12-26T01:04:27.441Z"
+  },
+  "hash_list": {
+    "index-meta.json": "76afb6a933a2a2219eb04e4c6e5a4f2726f626cf8e2d5de08e9810fd29494f12",
+    "tags-event.csv": "ef7a1e8651f609e112f7ca12bf4c4baac9c5e4cce8c669ae91fffb29bba17dde"
+  }
+}

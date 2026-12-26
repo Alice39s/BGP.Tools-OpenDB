@@ -1,0 +1,14 @@
+{
+  "timestamp": 1798247067,
+  "version": "1.0",
+  "tag_name": "icrit",
+  "tag_count": 408,
+  "actual_entries": 408,
+  "stats": {
+    "generated_at": "2026-12-26T01:04:27.411Z"
+  },
+  "hash_list": {
+    "index-meta.json": "cd55b0a3544fa9a5058d671d117576480ad807c5dca296d8eb2d63a460032f6f",
+    "tags-icrit.csv": "5c1de031dc4f806efb355a30913fb82536bdf84cc0d6bf1d70242fe22c15f53a"
+  }
+}

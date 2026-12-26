@@ -1,0 +1,14 @@
+{
+  "timestamp": 1798247067,
+  "version": "1.0",
+  "tag_name": "dsl",
+  "tag_count": 3744,
+  "actual_entries": 3744,
+  "stats": {
+    "generated_at": "2026-12-26T01:04:27.399Z"
+  },
+  "hash_list": {
+    "index-meta.json": "d73186b035130da19c95aec5d67723acbb6ff19f3cbba073281154b6be4b1649",
+    "tags-dsl.csv": "f7b3c5c7f06ce229453ea79cb218dcc717a6143e05bd167cd5121d1e07384ed1"
+  }
+}

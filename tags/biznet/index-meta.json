@@ -1,0 +1,14 @@
+{
+  "timestamp": 1798247067,
+  "version": "1.0",
+  "tag_name": "biznet",
+  "tag_count": 1740,
+  "actual_entries": 1740,
+  "stats": {
+    "generated_at": "2026-12-26T01:04:27.456Z"
+  },
+  "hash_list": {
+    "index-meta.json": "e524fb10bc06dbcc1ba1eaf2ca9662df6b4c3c4ffd39c2a72c31f8075ea6b04c",
+    "tags-biznet.csv": "80ac3b5040b1b9dbbe881d6d50b27aca777b737c27348480157f0784341665f7"
+  }
+}

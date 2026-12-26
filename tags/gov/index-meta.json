@@ -1,0 +1,14 @@
+{
+  "timestamp": 1798247067,
+  "version": "1.0",
+  "tag_name": "gov",
+  "tag_count": 1434,
+  "actual_entries": 1434,
+  "stats": {
+    "generated_at": "2026-12-26T01:04:27.417Z"
+  },
+  "hash_list": {
+    "index-meta.json": "b95f20cc40e9de31a629b2d93866d425d247cff2a279c387ace3b77f8083f7d2",
+    "tags-gov.csv": "510f97214c96e3276dfa3f0f2369ab3ff46cf6b3269d6d1341dc47b51c52ad7a"
+  }
+}
