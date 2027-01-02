@@ -1,0 +1,14 @@
+{
+  "timestamp": 1798851846,
+  "version": "1.0",
+  "tag_name": "satnet",
+  "tag_count": 46,
+  "actual_entries": 46,
+  "stats": {
+    "generated_at": "2027-01-02T01:04:07.016Z"
+  },
+  "hash_list": {
+    "index-meta.json": "64d1f608c549ad4e2f4f8c7ed5c58105606f8b6d7b542a723ae124fa31a24f49",
+    "tags-satnet.csv": "75ba9fe36951f06b2a6bd160dbd82167ee47302f466a23a39b38da18552f1941"
+  }
+}

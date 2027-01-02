@@ -1,0 +1,14 @@
+{
+  "timestamp": 1798851846,
+  "version": "1.0",
+  "tag_name": "c2s",
+  "tag_count": 1,
+  "actual_entries": 1,
+  "stats": {
+    "generated_at": "2027-01-02T01:04:07.008Z"
+  },
+  "hash_list": {
+    "index-meta.json": "70cff4ee451c665e2bd9e5d529ba20d5e423040dc7b75d91e72935329fe2f2ed",
+    "tags-c2s.csv": "8e413e63d4495ae9abd4a2f4db5d7f68a6187fb4cd23e54f969dc201fe48da0b"
+  }
+}
